@@ -1,15 +1,15 @@
-// Mock data for Indian stocks
+// Mock data for Indian stocks with BSE codes
 export const INDIAN_STOCKS = [
-  { symbol: 'RELIANCE', name: 'Reliance Industries Ltd.' },
-  { symbol: 'TCS', name: 'Tata Consultancy Services Ltd.' },
-  { symbol: 'INFY', name: 'Infosys Ltd.' },
-  { symbol: 'HDFCBANK', name: 'HDFC Bank Ltd.' },
-  { symbol: 'ICICIBANK', name: 'ICICI Bank Ltd.' },
-  { symbol: 'HINDUNILVR', name: 'Hindustan Unilever Ltd.' },
-  { symbol: 'SBIN', name: 'State Bank of India' },
-  { symbol: 'KOTAKBANK', name: 'Kotak Mahindra Bank Ltd.' },
-  { symbol: 'BAJFINANCE', name: 'Bajaj Finance Ltd.' },
-  { symbol: 'BHARTIARTL', name: 'Bharti Airtel Ltd.' },
+  { symbol: 'RELIANCE', name: 'Reliance Industries Ltd.', bseCode: '500325' },
+  { symbol: 'TCS', name: 'Tata Consultancy Services Ltd.', bseCode: '532540' },
+  { symbol: 'INFY', name: 'Infosys Ltd.', bseCode: '500209' },
+  { symbol: 'HDFCBANK', name: 'HDFC Bank Ltd.', bseCode: '500180' },
+  { symbol: 'ICICIBANK', name: 'ICICI Bank Ltd.', bseCode: '532174' },
+  { symbol: 'HINDUNILVR', name: 'Hindustan Unilever Ltd.', bseCode: '500696' },
+  { symbol: 'SBIN', name: 'State Bank of India', bseCode: '500112' },
+  { symbol: 'KOTAKBANK', name: 'Kotak Mahindra Bank Ltd.', bseCode: '500247' },
+  { symbol: 'BAJFINANCE', name: 'Bajaj Finance Ltd.', bseCode: '500034' },
+  { symbol: 'BHARTIARTL', name: 'Bharti Airtel Ltd.', bseCode: '532454' },
 ]
 
 export const MOCK_DATA = {
@@ -151,3 +151,237 @@ export const TICKER_STOCKS = [
   { symbol: 'BHARTIARTL', prediction: 'Decrease', currentPrice: '₹1,523.45', change: '-0.56%' },
 ]
 
+// News announcements data
+export const NEWS_ANNOUNCEMENTS = {
+  "announcements": [
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7f71be33-c91f-46bf-afdd-e4aa3ba13c86.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "31-Oct-2025",
+      "description": "Announcement under Regulation 30 (LODR)-Credit Rating",
+      "full_content": "Announcement under Regulation 30 (LODR)-Credit Rating. This is to inform that Moody's, vide its press release dated October 31, 2025, has reaffirmed the credit rating of \"Baa2\" with a \"Stable\" outlook issued by it, for the Senior Unsecured ....",
+      "headline": "This is to inform that Moody's, vide its press release dated October 31, 2025, has reaffirmed the credit rating of \"Baa2\" with a \"Stable\" outlook issued by it, for the Senior Unsecured ....",
+      "is_critical": true,
+      "news_id": "6236aa16-8220-4d22-bbb9-c70be2504c65",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Credit Rating",
+      "time": "21:12:08",
+      "timestamp": "31-Oct-2025 21:12:08"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e683978-a54c-44a8-b723-c4eab733f656.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "30-Oct-2025",
+      "description": "Announcement under Regulation 30 (LODR)-Credit Rating",
+      "full_content": "Announcement under Regulation 30 (LODR)-Credit Rating. Re-affirmation of rating with respect to the Non-convertible Debentures, Commercial Paper and bank loan facilities of the Company.",
+      "headline": "Re-affirmation of rating with respect to the Non-convertible Debentures, Commercial Paper and bank loan facilities of the Company.",
+      "is_critical": true,
+      "news_id": "3e32bc59-ff8c-46f3-9ebb-36bde5caf7f9",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Credit Rating",
+      "time": "23:37:13",
+      "timestamp": "30-Oct-2025 23:37:13"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/75206243-e273-43cb-be26-2f0432be7263.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "30-Oct-2025",
+      "description": "Media Release By The Company",
+      "full_content": "Media Release By The Company. Please find attached a media release by the Company, titled \"Reliance and Google Partner to Accelerate India's AI Revolution across Consumers and Enterprises.\"",
+      "headline": "Please find attached a media release by the Company, titled \"Reliance and Google Partner to Accelerate India's AI Revolution across Consumers and Enterprises.\"",
+      "is_critical": false,
+      "news_id": "60a3432f-4024-4a3b-b788-6260836fc788",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "General",
+      "time": "17:04:19",
+      "timestamp": "30-Oct-2025 17:04:19"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6593760-98d6-4c6b-9002-ff528b2486e2.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "2025-10-30T16:17:51.23",
+      "description": "Voluntary Liquidation Of REC Systems (Thailand) Co., Ltd.",
+      "full_content": "Voluntary Liquidation Of REC Systems (Thailand) Co., Ltd.. Voluntary Liquidation of REC Systems (Thailand) Co., Ltd.",
+      "headline": "Voluntary Liquidation of REC Systems (Thailand) Co., Ltd.",
+      "is_critical": false,
+      "news_id": "2e515d46-d233-42e2-a29b-c0a36de82bda",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "General",
+      "time": "2025-10-30T16:17:51.23",
+      "timestamp": "2025-10-30T16:17:51.23 2025-10-30T16:17:51.23"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5d1e6070-bcb6-433d-912a-b1bd4886ff72.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "25-Oct-2025",
+      "description": "Announcement under Regulation 30 (LODR)-Acquisition",
+      "full_content": "Announcement under Regulation 30 (LODR)-Acquisition. Reliance Intelligence Limited, a wholly owned subsidiary of the Company, as on October 24, 2025 incorporated Reliance Enterprise Intelligence Limited.",
+      "headline": "Reliance Intelligence Limited, a wholly owned subsidiary of the Company, as on October 24, 2025 incorporated Reliance Enterprise Intelligence Limited.",
+      "is_critical": true,
+      "news_id": "f301285b-29be-4c4d-b806-be5d6b7126f4",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Acquisition",
+      "time": "11:52:00",
+      "timestamp": "25-Oct-2025 11:52:00"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0bd32e2a-acd8-4701-bd92-044c9a744c14.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "24-Oct-2025",
+      "description": "Statement",
+      "full_content": "Statement. Statement",
+      "headline": "Statement",
+      "is_critical": false,
+      "news_id": "b353f438-8942-4701-8d92-f2805970c5ce",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "General",
+      "time": "21:04:05",
+      "timestamp": "24-Oct-2025 21:04:05"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2454c0f-aad9-4d23-add0-dfe3d49aa8d6.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "2025-10-19T22:53:04.41",
+      "description": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
+      "full_content": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript. Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2025, at the analyst meet ....",
+      "headline": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2025, at the analyst meet ....",
+      "is_critical": false,
+      "news_id": "7af0f246-2dc6-4968-9a96-088395f367fb",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Earnings Call Transcript",
+      "time": "2025-10-19T22:53:04.41",
+      "timestamp": "2025-10-19T22:53:04.41 2025-10-19T22:53:04.41"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6addc00b-b4ac-45d7-9820-71e4a67db3d3.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "2025-10-18T12:06:41.11",
+      "description": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+      "full_content": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome. Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2025, at the analyst ....",
+      "headline": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2025, at the analyst ....",
+      "is_critical": false,
+      "news_id": "36e77a60-37bb-4f3f-842e-87d5d5ae63ba",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Analyst / Investor Meet",
+      "time": "2025-10-18T12:06:41.11",
+      "timestamp": "2025-10-18T12:06:41.11 2025-10-18T12:06:41.11"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b74bb5fb-c15b-42f1-b853-34231e587f46.pdf",
+      "category": "Company Update",
+      "company_name": "Reliance Industries Ltd",
+      "date": "17-Oct-2025",
+      "description": "Announcement under Regulation 30 (LODR)-Investor Presentation",
+      "full_content": "Announcement under Regulation 30 (LODR)-Investor Presentation. Please find attached presentation on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2025.",
+      "headline": "Please find attached presentation on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2025.",
+      "is_critical": false,
+      "news_id": "ff6f5b34-4915-4b3e-b103-691655361af6",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Investor Presentation",
+      "time": "19:25:38",
+      "timestamp": "17-Oct-2025 19:25:38"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/98628abb-abd7-45e0-a068-259cabdbb22a.pdf",
+      "category": "Board Meeting",
+      "company_name": "Reliance Industries Ltd",
+      "date": "17-Oct-2025",
+      "description": "Board Meeting Outcome for Consolidated And Standalone Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2025.",
+      "full_content": "Board Meeting Outcome for Consolidated And Standalone Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2025.. Please find attached Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2025.",
+      "headline": "Please find attached Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2025.",
+      "is_critical": false,
+      "news_id": "d738270b-ad3a-4e80-a5d5-3ece78a98980",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Outcome of Board Meeting",
+      "time": "19:05:09",
+      "timestamp": "17-Oct-2025 19:05:09"
+    },
+    {
+      "announcement_type": "A",
+      "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8abf0b4e-efad-4581-9962-01caf39489b9.pdf",
+      "category": "Result",
+      "company_name": "Reliance Industries Ltd",
+      "date": "2025-10-17T19:00:55.18",
+      "description": "Consolidated And Standalone Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2025",
+      "full_content": "Consolidated And Standalone Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2025. Please find attached Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2025",
+      "headline": "Please find attached Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2025",
+      "is_critical": false,
+      "news_id": "8fdc7c75-ff59-4ced-a580-1c780740fead",
+      "pdf_flag": true,
+      "scrip_code": "500325",
+      "subcategory": "Financial Results",
+      "time": "2025-10-17T19:00:55.18",
+      "timestamp": "2025-10-17T19:00:55.18 2025-10-17T19:00:55.18"
+    }
+  ],
+  "lookback_days": 25,
+  "scrip_code": "500325",
+  "total_announcements": 13
+}
+
+// Market Overview Data
+export const MARKET_OVERVIEW = {
+  nifty50: {
+    name: "NIFTY 50",
+    value: "24,123.80",
+    change: "+156.35",
+    changePercent: "+0.65%",
+    isPositive: true
+  },
+  sensex: {
+    name: "SENSEX",
+    value: "79,486.50",
+    change: "+489.25",
+    changePercent: "+0.62%",
+    isPositive: true
+  },
+  marketStatus: "Open",
+  sentiment: "Bullish",
+  lastUpdated: "Nov 5, 2025 3:30 PM IST"
+}
+
+// AI Model Stats
+export const AI_MODEL_STATS = {
+  modelAccuracy: "87.5%",
+  successfulPredictions: 1247,
+  confidenceLevel: "High",
+  totalPredictions: 1425,
+  accuracyTrend: "+2.3%"
+}
+
+// Platform Stats
+export const PLATFORM_STATS = {
+  totalStocksTracked: 250,
+  averagePredictionAccuracy: "85.8%",
+  predictionsToday: 45,
+  marketVolatility: "Moderate",
+  activeUsers: "12.5K"
+}
